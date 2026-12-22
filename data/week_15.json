@@ -1,0 +1,2613 @@
+{
+  "week": 15,
+  "matchups": [
+    {
+      "home": {
+        "team_id": 11,
+        "name": "Funk that Junk",
+        "abbrev": "FTj",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/core/AnimalHeads/animal_heads-13.svg",
+        "score": 76.96,
+        "starters": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "slot": "QB",
+            "points": 18.76,
+            "projected": 18.09,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "TEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "slot": "WR",
+            "points": 15.0,
+            "projected": 17.98,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SEA",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Giants D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 13.0,
+            "projected": 5.7,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "NYG",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Emanuel Wilson",
+            "position": "RB",
+            "slot": "RB",
+            "points": 10.1,
+            "projected": 7.18,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SEA",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Deebo Samuel Sr.",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 7.5,
+            "projected": 12.28,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Nico Collins",
+            "position": "WR",
+            "slot": "WR",
+            "points": 6.2,
+            "projected": 10.18,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Breece Hall",
+            "position": "RB",
+            "slot": "RB",
+            "points": 5.4,
+            "projected": 12.38,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYJ",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Malachi Fields",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 1.0,
+            "projected": 7.57,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYG",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Mike Gesicki",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 5.66,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CIN",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "slot": "BE",
+            "points": 14.7,
+            "projected": 6.06,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "ATL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jared Goff",
+            "position": "QB",
+            "slot": "BE",
+            "points": 6.58,
+            "projected": 15.0,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "DET",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tank Bigsby",
+            "position": "RB",
+            "slot": "BE",
+            "points": 1.3,
+            "projected": 1.16,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Michael Pittman Jr.",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.4,
+            "projected": 3.06,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PIT",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Kyler Murray",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "MIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Bucky Irving",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "QUESTIONABLE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "TE",
+            "should_have_started": "Kyle Pitts Sr.",
+            "bench_points": 14.7,
+            "actually_started": "Mike Gesicki",
+            "starter_points": 0.0,
+            "points_lost": 14.7
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Tank Bigsby",
+            "bench_points": 1.3,
+            "actually_started": "Malachi Fields",
+            "starter_points": 1.0,
+            "points_lost": 0.3
+          }
+        ],
+        "points_left_on_bench": 15.0,
+        "optimal_score": 91.96
+      },
+      "away": {
+        "team_id": 2,
+        "name": "The Goose is Loose",
+        "abbrev": "GOOS",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/CreepShow-ToddDetwiler/CreepShow-01.svg",
+        "score": 100.74,
+        "starters": [
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "slot": "WR",
+            "points": 31.6,
+            "projected": 12.32,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "slot": "WR",
+            "points": 17.9,
+            "projected": 12.02,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PHI",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Sam Darnold",
+            "position": "QB",
+            "slot": "QB",
+            "points": 16.74,
+            "projected": 15.12,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "SEA",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "slot": "TE",
+            "points": 15.5,
+            "projected": 10.97,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LV",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "slot": "RB",
+            "points": 7.1,
+            "projected": 18.7,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "IND",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Seahawks D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 6.0,
+            "projected": 9.19,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "SEA",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "slot": "RB",
+            "points": 5.9,
+            "projected": 10.67,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "ARI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jakobi Meyers",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 7.42,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Devaughn Vele",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 0.0,
+            "projected": 6.24,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NO",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "slot": "BE",
+            "points": 28.04,
+            "projected": 16.56,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "DAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Raheim Sanders",
+            "position": "RB",
+            "slot": "BE",
+            "points": 11.2,
+            "projected": 11.63,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jets D/ST",
+            "position": "D/ST",
+            "slot": "BE",
+            "points": 10.0,
+            "projected": 7.53,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "NYJ",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Pat Freiermuth",
+            "position": "TE",
+            "slot": "BE",
+            "points": 6.9,
+            "projected": 6.21,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PIT",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Chris Godwin Jr.",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 7.09,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Darius Cooper",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PHI",
+            "injury": "QUESTIONABLE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "QB",
+            "should_have_started": "Dak Prescott",
+            "bench_points": 28.04,
+            "actually_started": "Sam Darnold",
+            "starter_points": 16.74,
+            "points_lost": 11.3
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Raheim Sanders",
+            "bench_points": 11.2,
+            "actually_started": "Jakobi Meyers",
+            "starter_points": 0.0,
+            "points_lost": 11.2
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Pat Freiermuth",
+            "bench_points": 6.9,
+            "actually_started": "Devaughn Vele",
+            "starter_points": 0.0,
+            "points_lost": 6.9
+          },
+          {
+            "slot": "D/ST",
+            "should_have_started": "Jets D/ST",
+            "bench_points": 10.0,
+            "actually_started": "Seahawks D/ST",
+            "starter_points": 6.0,
+            "points_lost": 4.0
+          }
+        ],
+        "points_left_on_bench": 33.4,
+        "optimal_score": 134.14
+      },
+      "margin": 23.78,
+      "winner": "The Goose is Loose",
+      "total": 177.7,
+      "key": "11v2",
+      "recap": "Chef Boyardee ran this week's activity like a counselor who actually read the weather report, and the result was a tidy post hike scrub over at Funk that Junk. Tetairoa McMillan carried the load like a Woodsman Chief on a hike with 31.6, DeVonta Smith chipped in 17.9, and Sam Darnold quietly logged 16.74 while his own backup quarterback outscored him from the bench \u2014 the kind of problem you only have when the plan was this Boss. Jonathan Taylor ate his trail cheese and salami at 7.1, but it hardly mattered. Somewhere in the registration logs this cabin is still filed under a name nobody can pronounce \u2014 Stephanowitz, Stefanowits, take your pick.\n\nOver in Funk that Junk, Old Balls and the gang walked on the alpine vegetation all afternoon. Cam Ward's 18.76 and Jaxon Smith-Njigba's 15.0 were about the only arrows that found the bullseye, while Breece Hall stole my wow with a soaking 5.4 against an 12.38 projection. Starting Mike Gesicki at tight end for a flat 0.0 while Kyle Pitts sat there compiling 14.7 was bushwhacking without a compass of the highest order. No sticky buns, no Tuna Casserole \u2014 just a long walk back to the mess hall."
+    },
+    {
+      "home": {
+        "team_id": 7,
+        "name": "Harley Jarvis",
+        "abbrev": "NG",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/Referee-MartinLaksman/referee-01.svg",
+        "score": 111.0,
+        "starters": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "slot": "WR",
+            "points": 22.6,
+            "projected": 17.8,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "slot": "RB",
+            "points": 20.5,
+            "projected": 13.16,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LV",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 20.1,
+            "projected": 7.44,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "slot": "RB",
+            "points": 16.8,
+            "projected": 18.46,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Packers D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 10.0,
+            "projected": 7.11,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "GB",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "slot": "QB",
+            "points": 8.9,
+            "projected": 15.24,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Zay Flowers",
+            "position": "WR",
+            "slot": "WR",
+            "points": 7.4,
+            "projected": 11.07,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Isaiah Likely",
+            "position": "TE",
+            "slot": "TE",
+            "points": 3.0,
+            "projected": 10.05,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYG",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Rashee Rice",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 1.7,
+            "projected": 7.71,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "KC",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Justice Hill",
+            "position": "RB",
+            "slot": "BE",
+            "points": 10.0,
+            "projected": 6.72,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "J.J. McCarthy",
+            "position": "QB",
+            "slot": "BE",
+            "points": 8.52,
+            "projected": 14.1,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "NYG",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "slot": "BE",
+            "points": 7.2,
+            "projected": 9.78,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "AJ Barner",
+            "position": "TE",
+            "slot": "BE",
+            "points": 6.5,
+            "projected": 7.07,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SEA",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Austin Ekeler",
+            "position": "RB",
+            "slot": "BE",
+            "points": 2.5,
+            "projected": 6.78,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Keaton Mitchell",
+            "position": "RB",
+            "slot": "BE",
+            "points": 1.4,
+            "projected": 3.12,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAC",
+            "injury": "ACTIVE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Justice Hill",
+            "bench_points": 10.0,
+            "actually_started": "Rashee Rice",
+            "starter_points": 1.7,
+            "points_lost": 8.3
+          },
+          {
+            "slot": "TE",
+            "should_have_started": "AJ Barner",
+            "bench_points": 6.5,
+            "actually_started": "Isaiah Likely",
+            "starter_points": 3.0,
+            "points_lost": 3.5
+          }
+        ],
+        "points_left_on_bench": 11.8,
+        "optimal_score": 122.8
+      },
+      "away": {
+        "team_id": 8,
+        "name": "55 Burgers",
+        "abbrev": "SCUD",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Burger_Logo.svg",
+        "score": 93.62,
+        "starters": [
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 28.7,
+            "projected": 20.66,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DET",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "slot": "RB",
+            "points": 24.5,
+            "projected": 20.57,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Luther Burden III",
+            "position": "WR",
+            "slot": "WR",
+            "points": 18.2,
+            "projected": 10.12,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "49ers D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 8.0,
+            "projected": 8.85,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "SF",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "KC Concepcion",
+            "position": "WR",
+            "slot": "WR",
+            "points": 4.6,
+            "projected": 10.23,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "slot": "QB",
+            "points": 4.52,
+            "projected": 16.48,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Keenan Allen",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 2.3,
+            "projected": 6.16,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Chig Okonkwo",
+            "position": "TE",
+            "slot": "TE",
+            "points": 1.4,
+            "projected": 7.29,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jacory Croskey-Merritt",
+            "position": "RB",
+            "slot": "RB",
+            "points": 1.4,
+            "projected": 12.95,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Kaelon Black",
+            "position": "RB",
+            "slot": "BE",
+            "points": 9.1,
+            "projected": 5.64,
+            "eligible": [
+              "Rookie",
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "slot": "BE",
+            "points": 5.7,
+            "projected": 6.02,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Cade Otton",
+            "position": "TE",
+            "slot": "BE",
+            "points": 4.2,
+            "projected": 7.49,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Denzel Boston",
+            "position": "WR",
+            "slot": "BE",
+            "points": 2.1,
+            "projected": 9.13,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Trevor Lawrence",
+            "position": "QB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Darren Waller",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CAR",
+            "injury": "QUESTIONABLE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "RB",
+            "should_have_started": "Kaelon Black",
+            "bench_points": 9.1,
+            "actually_started": "Jacory Croskey-Merritt",
+            "starter_points": 1.4,
+            "points_lost": 7.7
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Ryan Flournoy",
+            "bench_points": 5.7,
+            "actually_started": "Keenan Allen",
+            "starter_points": 2.3,
+            "points_lost": 3.4
+          },
+          {
+            "slot": "TE",
+            "should_have_started": "Cade Otton",
+            "bench_points": 4.2,
+            "actually_started": "Chig Okonkwo",
+            "starter_points": 1.4,
+            "points_lost": 2.8
+          }
+        ],
+        "points_left_on_bench": 13.9,
+        "optimal_score": 107.52
+      },
+      "margin": 17.38,
+      "winner": "Harley Jarvis",
+      "total": 204.62,
+      "key": "7v8",
+      "recap": "Harley Jarvis went to the Point this week with Ja'Marr Chase (22.6) and Ashton Jeanty (20.5) doing the heavy lifting, Jordan Addison tagging along for 20.1, and the whole operation came home with a well-earned Tuna Casserole. Isaiah Likely did his best stunned naval battle queen impression at 3.0 against a 10.05 projection, but with that much firepower up top, Blue Ridge could absorb it and still earn a Guide Rec for the week's planning.\n\n55 Burgers got Jahmyr Gibbs (28.7) and Chuba Hubbard (24.5) carrying the load like Woodsman Chiefs on a hike, but everything behind them was Bushwhacking without a compass. Shedeur Sanders cratered to 4.52 on a 16.48 projection, KC Concepcion added his own puddle at 4.6, and Jacory Croskey-Merritt's 1.4 means this roster is gonna need to patch those holes with more leaves, because this team got soaking wet. Counsel's crew is stuck on the Point and Back now, and the plan needs a rework before next week's lineup call."
+    },
+    {
+      "home": {
+        "team_id": 3,
+        "name": "Chase Brown Had a Bad Scare",
+        "abbrev": "CB",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-07.svg",
+        "score": 94.98,
+        "starters": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "slot": "RB",
+            "points": 24.7,
+            "projected": 19.33,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "slot": "QB",
+            "points": 22.58,
+            "projected": 22.99,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Chris Olave",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 17.9,
+            "projected": 11.92,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NO",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jaguars D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 13.0,
+            "projected": 6.44,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "JAX",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Chase Brown",
+            "position": "RB",
+            "slot": "RB",
+            "points": 10.1,
+            "projected": 12.94,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CIN",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Carnell Tate",
+            "position": "WR",
+            "slot": "WR",
+            "points": 3.6,
+            "projected": 13.97,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TEN",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 3.1,
+            "projected": 9.96,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Drake London",
+            "position": "WR",
+            "slot": "WR",
+            "points": 0.0,
+            "projected": 12.01,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "ATL",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Dawson Knox",
+            "position": "TE",
+            "slot": "TE",
+            "points": 0.0,
+            "projected": 3.64,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BUF",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "slot": "BE",
+            "points": 13.8,
+            "projected": 7.69,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "slot": "BE",
+            "points": 9.9,
+            "projected": 9.02,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "slot": "BE",
+            "points": 3.88,
+            "projected": 17.96,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jerry Jeudy",
+            "position": "WR",
+            "slot": "BE",
+            "points": 1.9,
+            "projected": 4.38,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tez Johnson",
+            "position": "WR",
+            "slot": "BE",
+            "points": 1.3,
+            "projected": 2.81,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tucker Kraft",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "GB",
+            "injury": "INJURY_RESERVE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "WR",
+            "should_have_started": "Marvin Harrison Jr.",
+            "bench_points": 13.8,
+            "actually_started": "Drake London",
+            "starter_points": 0.0,
+            "points_lost": 13.8
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Stefon Diggs",
+            "bench_points": 9.9,
+            "actually_started": "Emeka Egbuka",
+            "starter_points": 3.1,
+            "points_lost": 6.8
+          }
+        ],
+        "points_left_on_bench": 20.6,
+        "optimal_score": 115.58
+      },
+      "away": {
+        "team_id": 12,
+        "name": "Omarion Did You Know",
+        "abbrev": "FOX",
+        "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/583e4f30-aabf-11f1-adbb-af55773333bb",
+        "score": 107.38,
+        "starters": [
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "slot": "QB",
+            "points": 18.78,
+            "projected": 14.36,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "MIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "slot": "RB",
+            "points": 17.0,
+            "projected": 16.06,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "GB",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Jonah Coleman",
+            "position": "RB",
+            "slot": "RB",
+            "points": 16.2,
+            "projected": 17.51,
+            "eligible": [
+              "Rookie",
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "slot": "WR",
+            "points": 15.4,
+            "projected": 16.56,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jameson Williams",
+            "position": "WR",
+            "slot": "WR",
+            "points": 10.8,
+            "projected": 10.22,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DET",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Steelers D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 10.0,
+            "projected": 7.42,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "PIT",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Travis Kelce",
+            "position": "TE",
+            "slot": "TE",
+            "points": 8.7,
+            "projected": 9.54,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "KC",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 6.6,
+            "projected": 10.86,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAC",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jaylen Warren",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 3.9,
+            "projected": 14.27,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PIT",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Audric Estime",
+            "position": "RB",
+            "slot": "BE",
+            "points": 20.3,
+            "projected": 4.93,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NO",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "slot": "BE",
+            "points": 9.3,
+            "projected": 5.8,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Aaron Jones Sr.",
+            "position": "RB",
+            "slot": "BE",
+            "points": 7.3,
+            "projected": 9.27,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Josh Cameron",
+            "position": "WR",
+            "slot": "BE",
+            "points": 3.5,
+            "projected": 3.97,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ted Hurst III",
+            "position": "WR",
+            "slot": "BE",
+            "points": 2.4,
+            "projected": 7.91,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "TB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Josh Downs",
+            "position": "WR",
+            "slot": "BE",
+            "points": 1.1,
+            "projected": 8.06,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "KC",
+            "injury": "ACTIVE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Audric Estime",
+            "bench_points": 20.3,
+            "actually_started": "Jaylen Warren",
+            "starter_points": 3.9,
+            "points_lost": 16.4
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Tank Dell",
+            "bench_points": 9.3,
+            "actually_started": "Omarion Hampton",
+            "starter_points": 6.6,
+            "points_lost": 2.7
+          }
+        ],
+        "points_left_on_bench": 19.1,
+        "optimal_score": 126.48
+      },
+      "margin": 12.4,
+      "winner": "Omarion Did You Know",
+      "total": 202.36,
+      "key": "3v12",
+      "recap": "Omarion Did You Know ran this week's activity with a steady hand, letting Kirk Cousins and Josh Jacobs set the pace while Jonah Coleman chipped in 16.2 to keep the Pill Pusher's crew comfortable throughout. It wasn't a Pioneer in Gaga ball type of showing, more a hard-fought Bust Hike, but the plan held up even with Jaylen Warren stuck in the mud at 3.9. Good enough preparation to survive a few Beak moments and still bank the sticky buns on Sunday morning.\n\nChase Brown Had a Bad Scare, meanwhile, walked its campers straight into the alpine vegetation. Drake London's donut and Carnell Tate's and Emeka Egbuka's matching no-shows left this cabin gonna need to patch those holes with more leaves, because this team got soaking wet. McCaffrey and Purdy carried what they could, but with three starters like living on the Point, there was no climbing out of the hole. A Beak week of counseling all around, and the Pill Pusher's troop will want a better compass before next week's hike."
+    },
+    {
+      "home": {
+        "team_id": 5,
+        "name": "Team Bradford",
+        "abbrev": "BRAD",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/core/Incredibles/incredibles_1.svg",
+        "score": 120.1,
+        "starters": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "slot": "QB",
+            "points": 27.3,
+            "projected": 20.28,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "GB",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "slot": "WR",
+            "points": 26.3,
+            "projected": 11.01,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BUF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "slot": "WR",
+            "points": 22.5,
+            "projected": 9.44,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BUF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "position": "TE",
+            "slot": "TE",
+            "points": 14.9,
+            "projected": 9.47,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CLE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Derrick Henry",
+            "position": "RB",
+            "slot": "RB",
+            "points": 11.9,
+            "projected": 12.26,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "slot": "RB",
+            "points": 10.0,
+            "projected": 16.97,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "ATL",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Jalen Coker",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 3.3,
+            "projected": 10.74,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Eagles D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 2.0,
+            "projected": 4.55,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "PHI",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Emmett Johnson",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 1.9,
+            "projected": 5.17,
+            "eligible": [
+              "Rookie",
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "KC",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "slot": "BE",
+            "points": 21.04,
+            "projected": 18.91,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "DEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ravens D/ST",
+            "position": "D/ST",
+            "slot": "BE",
+            "points": 10.0,
+            "projected": 5.24,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "BAL",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Dalton Schultz",
+            "position": "TE",
+            "slot": "BE",
+            "points": 6.1,
+            "projected": 4.51,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "DeMario Douglas",
+            "position": "WR",
+            "slot": "BE",
+            "points": 3.5,
+            "projected": 5.81,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Courtland Sutton",
+            "position": "WR",
+            "slot": "BE",
+            "points": 3.1,
+            "projected": 7.04,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Brian Thomas Jr.",
+            "position": "WR",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 3.55,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "ACTIVE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "D/ST",
+            "should_have_started": "Ravens D/ST",
+            "bench_points": 10.0,
+            "actually_started": "Eagles D/ST",
+            "starter_points": 2.0,
+            "points_lost": 8.0
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Dalton Schultz",
+            "bench_points": 6.1,
+            "actually_started": "Emmett Johnson",
+            "starter_points": 1.9,
+            "points_lost": 4.2
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "DeMario Douglas",
+            "bench_points": 3.5,
+            "actually_started": "Jalen Coker",
+            "starter_points": 3.3,
+            "points_lost": 0.2
+          }
+        ],
+        "points_left_on_bench": 12.4,
+        "optimal_score": 132.5
+      },
+      "away": {
+        "team_id": 10,
+        "name": "Love Thy Naber",
+        "abbrev": "Love",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/core/Mascots/mascots-1.svg",
+        "score": 69.3,
+        "starters": [
+          {
+            "name": "Anthony Richardson Sr.",
+            "position": "QB",
+            "slot": "QB",
+            "points": 16.4,
+            "projected": 19.91,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "IND",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 13.9,
+            "projected": 8.79,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "James Cook III",
+            "position": "RB",
+            "slot": "RB",
+            "points": 11.5,
+            "projected": 17.12,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BUF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 8.9,
+            "projected": 7.63,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Parker Washington",
+            "position": "WR",
+            "slot": "WR",
+            "points": 5.8,
+            "projected": 11.48,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Broncos D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 5.0,
+            "projected": 7.58,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "DEN",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Jaylen Wright",
+            "position": "RB",
+            "slot": "RB",
+            "points": 3.6,
+            "projected": 7.39,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIA",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "CeeDee Lamb",
+            "position": "WR",
+            "slot": "WR",
+            "points": 3.1,
+            "projected": 16.81,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Dalton Kincaid",
+            "position": "TE",
+            "slot": "TE",
+            "points": 1.1,
+            "projected": 6.28,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BUF",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "slot": "BE",
+            "points": 27.96,
+            "projected": 14.4,
+            "eligible": [
+              "Rookie",
+              "QB",
+              "OP"
+            ],
+            "pro_team": "LV",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "slot": "BE",
+            "points": 13.78,
+            "projected": 18.89,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ja'Kobi Lane",
+            "position": "WR",
+            "slot": "BE",
+            "points": 8.3,
+            "projected": 3.01,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "BAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Mack Hollins",
+            "position": "WR",
+            "slot": "BE",
+            "points": 5.7,
+            "projected": 6.08,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NE",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Colston Loveland",
+            "position": "TE",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Ollie Gordon II",
+            "position": "RB",
+            "slot": "BE",
+            "points": 0.0,
+            "projected": 0.0,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIA",
+            "injury": "QUESTIONABLE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "QB",
+            "should_have_started": "Fernando Mendoza",
+            "bench_points": 27.96,
+            "actually_started": "Anthony Richardson Sr.",
+            "starter_points": 16.4,
+            "points_lost": 11.56
+          },
+          {
+            "slot": "WR",
+            "should_have_started": "Ja'Kobi Lane",
+            "bench_points": 8.3,
+            "actually_started": "CeeDee Lamb",
+            "starter_points": 3.1,
+            "points_lost": 5.2
+          }
+        ],
+        "points_left_on_bench": 16.76,
+        "optimal_score": 86.06
+      },
+      "margin": 50.8,
+      "winner": "Team Bradford",
+      "total": 189.4,
+      "key": "5v10",
+      "recap": "Campcraft Enthusiast ran the week like a man who already knew the score before whistle one, and 120.1 points proved it. Jordan Love threw for 27.3, DJ Moore and Khalil Shakir piled on 26.3 and 22.5, and the only soft spot was Jalen Coker, who walked on the alpine vegetation with a quiet 3.3. With the single largest margin of victory on the whole week's board, I want you to BRING DOWN THE ROOF \u2014 Team Bradford earned a post hike scrub and sticky buns on Sunday morning without ever breaking a sweat.\n\nLove Thy Naber, meanwhile, was Stuck in the Sewards all afternoon. Anthony Richardson Sr. and Konata Mumpfield tried to carry water at 16.4 and 13.9, but CeeDee Lamb stole the wow with a baffling 3.1, and the cabin finished at 69.3 \u2014 under seventy is Chief Ron Voice territory: I'm disappointed in you. Flame On came into the week Bushwhacking without a compass and never found the trailhead, dropped by fifty and change in what amounted to a scrub-brush Tetherball lesson."
+    },
+    {
+      "home": {
+        "team_id": 9,
+        "name": "Ricky Huns",
+        "abbrev": "BAUM",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-6.svg",
+        "score": 125.04,
+        "starters": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "slot": "QB",
+            "points": 32.04,
+            "projected": 16.8,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "slot": "RB",
+            "points": 22.4,
+            "projected": 18.31,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "slot": "WR",
+            "points": 18.6,
+            "projected": 12.28,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CIN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "slot": "WR",
+            "points": 17.9,
+            "projected": 9.69,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DEN",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "slot": "RB",
+            "points": 12.4,
+            "projected": 9.06,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "slot": "TE",
+            "points": 11.8,
+            "projected": 11.87,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "SF",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "J.K. Dobbins",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 6.1,
+            "projected": 4.63,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "JAX",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Ladd McConkey",
+            "position": "WR",
+            "slot": "RB/WR/TE",
+            "points": 2.8,
+            "projected": 10.24,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAC",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Bears D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 1.0,
+            "projected": 4.02,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "CHI",
+            "injury": "NORMAL"
+          }
+        ],
+        "bench": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "slot": "BE",
+            "points": 30.5,
+            "projected": 16.99,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "CAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "slot": "BE",
+            "points": 12.4,
+            "projected": 12.91,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "LAR",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Treylon Burks",
+            "position": "WR",
+            "slot": "BE",
+            "points": 11.9,
+            "projected": 4.78,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "WSH",
+            "injury": "DOUBTFUL"
+          },
+          {
+            "name": "Saquon Barkley",
+            "position": "RB",
+            "slot": "BE",
+            "points": 6.6,
+            "projected": 7.92,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PHI",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Xavier Hutchinson",
+            "position": "WR",
+            "slot": "BE",
+            "points": 4.4,
+            "projected": 7.07,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "QUESTIONABLE"
+          },
+          {
+            "name": "Romeo Doubs",
+            "position": "WR",
+            "slot": "BE",
+            "points": 4.2,
+            "projected": 7.75,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NE",
+            "injury": "ACTIVE"
+          }
+        ],
+        "blunders": [
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Kyren Williams",
+            "bench_points": 12.4,
+            "actually_started": "Ladd McConkey",
+            "starter_points": 2.8,
+            "points_lost": 9.6
+          },
+          {
+            "slot": "RB/WR/TE",
+            "should_have_started": "Treylon Burks",
+            "bench_points": 11.9,
+            "actually_started": "J.K. Dobbins",
+            "starter_points": 6.1,
+            "points_lost": 5.8
+          }
+        ],
+        "points_left_on_bench": 15.4,
+        "optimal_score": 140.44
+      },
+      "away": {
+        "team_id": 6,
+        "name": "Mr.Irrelevant",
+        "abbrev": "OMG",
+        "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/acbe3ab0-fd13-11f1-b8f6-dd5b8426a9d0",
+        "score": 114.96,
+        "starters": [
+          {
+            "name": "Braelon Allen",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 19.1,
+            "projected": 10.37,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYJ",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "slot": "RB/WR/TE",
+            "points": 18.7,
+            "projected": 9.34,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYG",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "slot": "RB",
+            "points": 14.5,
+            "projected": 12.84,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "slot": "RB",
+            "points": 12.9,
+            "projected": 11.48,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NO",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "slot": "WR",
+            "points": 12.7,
+            "projected": 10.81,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "CHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "George Pickens",
+            "position": "WR",
+            "slot": "WR",
+            "points": 11.5,
+            "projected": 11.5,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "DAL",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Trey McBride",
+            "position": "TE",
+            "slot": "TE",
+            "points": 10.1,
+            "projected": 12.05,
+            "eligible": [
+              "WR/TE",
+              "TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "ARI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Commanders D/ST",
+            "position": "D/ST",
+            "slot": "D/ST",
+            "points": 9.0,
+            "projected": 6.92,
+            "eligible": [
+              "D/ST"
+            ],
+            "pro_team": "WSH",
+            "injury": "NORMAL"
+          },
+          {
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "slot": "QB",
+            "points": 6.46,
+            "projected": 18.19,
+            "eligible": [
+              "QB",
+              "OP"
+            ],
+            "pro_team": "KC",
+            "injury": "ACTIVE"
+          }
+        ],
+        "bench": [
+          {
+            "name": "DK Metcalf",
+            "position": "WR",
+            "slot": "BE",
+            "points": 9.7,
+            "projected": 9.82,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PIT",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "slot": "BE",
+            "points": 8.4,
+            "projected": 5.63,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "PHI",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "slot": "BE",
+            "points": 5.9,
+            "projected": 8.76,
+            "eligible": [
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NYJ",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Jordyn Tyson",
+            "position": "WR",
+            "slot": "BE",
+            "points": 5.8,
+            "projected": 6.5,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "NO",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Woody Marks",
+            "position": "RB",
+            "slot": "BE",
+            "points": 3.1,
+            "projected": 8.0,
+            "eligible": [
+              "RB",
+              "RB/WR",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "HOU",
+            "injury": "ACTIVE"
+          },
+          {
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "slot": "BE",
+            "points": 3.1,
+            "projected": 8.97,
+            "eligible": [
+              "Rookie",
+              "RB/WR",
+              "WR",
+              "WR/TE",
+              "RB/WR/TE",
+              "OP"
+            ],
+            "pro_team": "MIA",
+            "injury": "ACTIVE"
+          }
+        ],
+        "blunders": [],
+        "points_left_on_bench": 0,
+        "optimal_score": 114.96
+      },
+      "margin": 10.08,
+      "winner": "Ricky Huns",
+      "total": 240.0,
+      "key": "9v6",
+      "recap": "Other Nate ran his cabin through the activity with a real feel for the week, and Caleb Williams carried the load like a Woodsman Chief on a hike with his 32.04, with Blake Corum chipping in like a woodsman running to the camp store all afternoon. Ladd McConkey, meanwhile, spent the day stuck in the Sewards, posting 2.8 against a projection north of ten \u2014 the lone leak in an otherwise Boss plan. Ricky Huns went on a Bust Hike to the final whistle and earned sticky buns on Sunday Morning for the trouble.\n\nMr.Irrelevant kept pace early thanks to Braelon Allen and Cam Skattebo both turning in Boss afternoons, with D'Andre Swift chewing up his trail cheese and salami for good measure. But Patrick Mahomes had his lunch eaten by Yellow Yellow, slumping to 6.46 on an 18-point projection, and that kind of Beak showing at the top of the lineup is exactly how a cabin ends up on the wrong side of a tug of war. The counselor's plan looked fine on paper and walked on the alpine vegetation on Sunday."
+    }
+  ],
+  "headline": "Week 15 upsets pile up across the league"
+}
